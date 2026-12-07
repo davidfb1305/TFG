@@ -6,7 +6,7 @@ extends Node3D
 @export var min_bounds: Vector3 = Vector3(-5.0, -3.0, 0.0)
 @export var max_bounds: Vector3 = Vector3(5.0, 3.0, 0.0)
 
-const JOYPAD_ID = 0
+@export var JOYPAD_ID = 0
 const deadzone: float = 0.5
 const suavizado: float = 20.0
 var initial_position: Vector3

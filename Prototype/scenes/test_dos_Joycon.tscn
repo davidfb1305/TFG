@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b02qw1e0evm8b"]
 
-[ext_resource type="Script" uid="uid://c3tqetou0mb8c" path="res://scripts/TwoJoyConTestController.gd" id="1_hpjgv"]
+[ext_resource type="Script" uid="uid://c3tqetou0mb8c" path="res://Prototype/scripts/TwoJoyConTestController.gd" id="1_hpjgv"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_6pmnr"]
 

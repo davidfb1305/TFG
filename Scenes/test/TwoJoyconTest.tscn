@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cxc1twyi2ndl5"]
+
+[ext_resource type="Script" uid="uid://bscphbyd7yt6p" path="res://Prototype/scripts/AcelTestCom.gd" id="1_h2utb"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_kh0q7"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_pe5hr"]
+
+[node name="TwoJoyconTest" type="Node3D" unique_id=1889617451]
+
+[node name="leftBlue" type="MeshInstance3D" parent="." unique_id=1963017100]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1249182, 0, 0)
+mesh = SubResource("BoxMesh_kh0q7")
+script = ExtResource("1_h2utb")
+
+[node name="rightRed" type="MeshInstance3D" parent="." unique_id=1830247173]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1180696, 0, 0)
+mesh = SubResource("SphereMesh_pe5hr")
+script = ExtResource("1_h2utb")
+JOYPAD_ID = 1
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=750955124]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4.526542)
